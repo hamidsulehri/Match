@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Soccer Ball White Base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-30,0a30,30 0,1 1,60 0a30,30 0,1 1,-60 0" />
+
+    <!-- Central Pentagon -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M54,45l8,6l-3,9h-10l-3,-9z" />
+
+    <!-- Top segment -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M54,24c3,0 5.5,0.4 8,1l-3,9l-5,4l-5,-4l-3,-9c2.5,-0.6 5,-1 8,-1z" />
+
+    <!-- Bottom segment -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M54,84c-3,0 -5.5,-0.4 -8,-1l3,-9l5,-4l5,4l3,9c-2.5,0.6 -5,1 -8,1z" />
+
+    <!-- Left segment -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M24,54c0,-3 0.4,-5.5 1,-8l9,3l4,5l-4,5l-9,3c-0.6,-2.5 -1,-5 -1,-8z" />
+
+    <!-- Right segment -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M84,54c0,3 -0.4,5.5 -1,8l-9,-3l-4,-5l4,-5l9,-3c0.6,2.5 1,5 1,8z" />
+
+    <!-- Top-Left diagonal -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M32,32c3,-3 6,-5 10,-6l-1,10l-6,4l-3,-8z" />
+    <!-- Top-Right diagonal -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M76,32c-3,-3 -6,-5 -10,-6l1,10l6,4l3,-8z" />
+    <!-- Bottom-Left diagonal -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M32,76c3,3 6,5 10,6l-1,-10l-6,-4l-3,8z" />
+    <!-- Bottom-Right diagonal -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M76,76c-3,3 -6,5 -10,6l1,-10l6,-4l3,8z" />
+</vector>

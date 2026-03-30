@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.MatchApplicatoin" parent="Theme.MaterialComponents.Light" />
+</resources>
